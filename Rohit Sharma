@@ -1,0 +1,58 @@
+1. Project Title / Headline
+Rohit Sharma Analytics: Multi-Format Cricket Performance Dashboard
+A dynamic and interactive data visualization dashboard designed to analyze and compare the performance of Rohit Sharma across all cricket formats — T20, ODI, and Test.
+2. Short Description / Purpose
+This dashboard provides a comprehensive analysis of Rohit Sharma’s cricket career using statistical insights from T20, ODI, and Test matches. It helps users understand performance trends, consistency, and strengths across formats.
+The dashboard highlights key metrics like runs
+strike rate, average, centuries, and match-wise performance. It is useful for cricket analysts, fans, and sports researchers who want to explore player performance in a data-driven way.
+3. Tech Stack
+The dashboard was built using the following tools and technologies:
+Power BI Desktop – Main data visualization platform for creating interactive reports
+Power Query – Used for data cleaning, transformation, and preparation
+DAX (Data Analysis Expressions) – Used to create calculated measures and KPIs
+Data Modeling – Relationships created between datasets (T20, ODI, Test stats)
+File Format – .pbix for developmentand .png for dashboard previews
+4. Data Source
+More information on where the data comes from and how it is structured:
+Source: Cricket statistics websites like ESPN Cricinfo / Kaggle datasets
+Data includes:
+Match-wise performance
+Runs scored
+Balls faced
+Strike rate
+Average
+Number of 50s and 100s
+Format type (T20, ODI, Test)
+5. Key Features / Dashboard
+📈 Performance Overview
+Total Runs, Matches, Average, Strike Rate across formats
+🏏 Format Comparison
+Compare T20 vs ODI vs Test performance
+📊 Year-wise Analysis
+Performance trends over different years
+🔥 Top Performances
+Highest scores and best innings
+🎯 Consistency Metrics
+50s, 100s, and match contribution
+📍 Interactive Filters
+Filter by format, year, and opponent
+6. Key Metrics Used
+Total Runs = SUM(Runs)
+Batting Average = Total Runs / Total Outs
+Strike Rate = (Runs / Balls Faced) × 100
+Total Centuries = COUNT of 100+ scores
+Total Half-Centuries = COUNT of 50–99 scores
+7. Advantages
+Easy to understand player performance
+Interactive and user-friendly dashboard
+Helps in comparing formats effectively
+Useful for presentations and sports analysis
+8. Limitations
+Depends on data accuracy
+Does not include real-time updates (unless connected to API)
+Limited to one player analysis
+9. Applications
+Sports analytics projects
+Cricket performance analysis
+Academic presentations
+Data visualization portfolio
